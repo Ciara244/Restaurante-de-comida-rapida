@@ -2,11 +2,11 @@ import React from 'react';
 
 const Producto = ({ producto, cantidad, alCambiarCantidad, modoOscuro }) => {
   // Elegimos colores según el modo
-  const cardClass = modoOscuro ? 'card bg-secondary text-white mb-3' : 'card bg-white mb-3 shadow-sm';
+  const productoClass = modoOscuro ? 'card bg-secondary text-white mb-3' : 'card bg-white mb-3 shadow-sm';
   
   return (
     <div className="col-12 col-sm-6 col-lg-4">
-      <div className={cardClass} style={{ height: '100%' }}>
+      <div className={productoClass} style={{ height: '100%' }}>
         <div className="card-body text-center d-flex flex-column justify-content-between">
           <div>
             <h5 className="card-title fw-bold">{producto.nombre}</h5>

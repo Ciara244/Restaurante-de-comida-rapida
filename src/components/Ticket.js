@@ -1,16 +1,16 @@
 import React from 'react';
 
 const Ticket = ({ total, impuestos, totalFinal, alLimpiar, modoOscuro }) => {
-  const cardClass = modoOscuro ? 'card bg-secondary text-white sticky-top' : 'card bg-white shadow sticky-top';
-  const tableClass = modoOscuro ? 'table table-dark' : 'table table-light';
+  const ticketClass = modoOscuro ? 'card bg-secondary text-white mb-3' : 'card bg-white mb-3 shadow-sm';
+  const miniTicket = modoOscuro ? 'table table-dark' : 'table table-light';
 
   return (
-    <div className={cardClass} style={{ top: '20px' }}>
+    <div className={ticketClass} style={{ top: '20px' }}>
       <div className="card-body">
         <h3 className="text-center mb-4">Ticket</h3>
         
         <div className="table-responsive">
-          <table className={tableClass}>
+          <table className={miniTicket}>
             <tbody>
               <tr>
                 <td>Subtotal:</td>

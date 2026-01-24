@@ -13,12 +13,12 @@ function App() {
 
   // Lógica: Sumar o restar cantidad
   const manejarCambioCantidad = (id, delta) => {
-    setCantidades(prev => {
-      const actual = prev[id] || 0;
+    setCantidades(antes => {
+      const actual = antes[id] || 0;
       const nuevo = actual + delta;
       // Evitamos negativos
-      if (nuevo < 0) return prev;
-      return { ...prev, [id]: nuevo };
+      if (nuevo < 0) return antes;
+      return { ...antes, [id]: nuevo };
     });
   };
 
